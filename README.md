@@ -100,6 +100,7 @@
 | [mcp](https://github.com/socialcrawl/mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/socialcrawl/mcp?style=flat-square) | MCP server for the SocialCrawl API: 802 endpoints on 95 platforms (TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Amazon, Google and more), with the credit price of every call. Run it with npx so... |
 | [social0-oss](https://github.com/Abhishek-B-R/social0-oss) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/Abhishek-B-R/social0-oss?style=flat-square) | Open-source multi-platform social media scheduler — compose once and publish to 9 networks in parallel, with live analytics, a unified inbox, and a REST API, CLI and MCP server for AI agents. Power... |
 | [content-factory](https://github.com/jutsuhq/content-factory) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jutsuhq/content-factory?style=flat-square) | Open-source AI faceless video generator for TikTok, YouTube Shorts and Reels on Apple silicon Macs. A free, local alternative to Higgsfield Content Factory: a script becomes a 30–120 s vertical vid... |
+| [svipall](https://github.com/illien-dev/svipall) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/illien-dev/svipall?style=flat-square) | Free, local Firecrawl alternative: a web search MCP and web scraping MCP server for Claude Code, Cursor and Codex. Any website to Markdown for LLM agents, past anti-bot walls and captchas on your o... |
 
 ## Content Creation Skills
 
