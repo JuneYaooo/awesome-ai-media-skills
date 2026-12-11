@@ -59,6 +59,7 @@
 | [muapi-comfyui](https://github.com/SamurAIGPT/muapi-comfyui) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/SamurAIGPT/muapi-comfyui?style=flat-square) | ComfyUI custom nodes for Seedance, Wan, and MiniMax H3 Spicy/uncensored-style video generation via MuAPI, plus 600+ image, video, audio, and enhancement models. |
 | [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/DU8866-nice/awesome-ai-drama?style=flat-square) | AI 短剧 / 漫剧开源工具大全：剧本、分镜、角色一致性、视频生成、配音口型、剪辑与合规发布 | Curated open-source tools for AI short dramas and motion comics |
 | [awesome-faceless](https://github.com/sasharun/awesome-faceless) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=flat-square) | 100+ AI tools & open-source pipelines for faceless YouTube, Shorts & TikTok (EN/中文/ES/JA/KO): TTS & local voices (ElevenLabs/Kokoro/Qwen3), video (Kling/Seedance/Veo/Wan/Runway), editing, automatio... |
+| [ComfyUI-Higgsfield-Direct](https://github.com/jeremieLouvaert/ComfyUI-Higgsfield-Direct) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jeremieLouvaert/ComfyUI-Higgsfield-Direct?style=flat-square) | Direct Higgsfield API integration for ComfyUI — multi-model image & video generation (Soul 2.0, Seedream 4, Kling 2.1, and more). No credits system, uses your own API key. |
 
 ## Social Media MCP Servers
 
