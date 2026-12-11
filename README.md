@@ -104,6 +104,7 @@
 | [svipall](https://github.com/illien-dev/svipall) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/illien-dev/svipall?style=flat-square) | Free, local Firecrawl alternative: a web search MCP and web scraping MCP server for Claude Code, Cursor and Codex. Any website to Markdown for LLM agents, past anti-bot walls and captchas on your o... |
 | [ReelFlow](https://github.com/pddamq/ReelFlow) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/pddamq/ReelFlow?style=flat-square) | Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu) |
 | [social0-oss](https://github.com/indiefleet/social0-oss) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/indiefleet/social0-oss?style=flat-square) | Open-source multi-platform social media scheduler — compose once and publish to 9 networks in parallel, with live analytics, a unified inbox, and a REST API, CLI and MCP server for AI agents. Power... |
+| [pinterest-content-research-mcp](https://github.com/siopenany/just-mcps/tree/main/packages/pinterest-content-research-mcp) | MCP Server | — | 🟢 Active | ![](https://img.shields.io/github/stars/siopenany/just-mcps?style=flat-square) | Read-only local stdio MCP server that searches Pinterest pins and reads pin and board details for visual content planning. Data calls need an OpenAny API key; no posting or account actions. |
 
 ## Content Creation Skills
 
