@@ -104,6 +104,7 @@
 | [svipall](https://github.com/illien-dev/svipall) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/illien-dev/svipall?style=flat-square) | Free, local Firecrawl alternative: a web search MCP and web scraping MCP server for Claude Code, Cursor and Codex. Any website to Markdown for LLM agents, past anti-bot walls and captchas on your o... |
 | [ReelFlow](https://github.com/pddamq/ReelFlow) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/pddamq/ReelFlow?style=flat-square) | Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu) |
 | [social0-oss](https://github.com/indiefleet/social0-oss) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/indiefleet/social0-oss?style=flat-square) | Open-source multi-platform social media scheduler — compose once and publish to 9 networks in parallel, with live analytics, a unified inbox, and a REST API, CLI and MCP server for AI agents. Power... |
+| [X MCP](https://github.com/CancelYourSaas/x-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/CancelYourSaas/x-mcp?style=flat-square) | Finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT, runs locally. |
 
 ## Content Creation Skills
 
@@ -147,6 +148,8 @@
 | [openshorts](https://github.com/mutonby/openshorts) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/mutonby/openshorts?style=flat-square) | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU s... |
 | [favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/alisadiq-ai/favstash-ai-video-editing-skills?style=flat-square) | AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio. |
 | [ViralMint](https://github.com/openclaw-easy/ViralMint) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=flat-square) | Open-source edition of ViralMint (viralmint.net): a local-first AI video editor for creators. Clip long videos into captioned shorts, turn scripts into videos, scout trends, design motion graphics,... |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/CancelYourSaas/hookcut-mcp?style=flat-square) | Turns long videos into branded, captioned vertical shorts; your AI picks the moments. Free, MIT, runs locally. |
+| [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/CancelYourSaas/slidecut-mcp?style=flat-square) | Makes TikTok / Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Free, MIT, runs locally. |
 
 ---
 
