@@ -60,6 +60,7 @@
 | [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/DU8866-nice/awesome-ai-drama?style=flat-square) | AI 短剧 / 漫剧开源工具大全：剧本、分镜、角色一致性、视频生成、配音口型、剪辑与合规发布 | Curated open-source tools for AI short dramas and motion comics |
 | [awesome-faceless](https://github.com/sasharun/awesome-faceless) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=flat-square) | 100+ AI tools & open-source pipelines for faceless YouTube, Shorts & TikTok (EN/中文/ES/JA/KO): TTS & local voices (ElevenLabs/Kokoro/Qwen3), video (Kling/Seedance/Veo/Wan/Runway), editing, automatio... |
 | [ComfyUI-Higgsfield-Direct](https://github.com/jeremieLouvaert/ComfyUI-Higgsfield-Direct) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jeremieLouvaert/ComfyUI-Higgsfield-Direct?style=flat-square) | Direct Higgsfield API integration for ComfyUI — multi-model image & video generation (Soul 2.0, Seedream 4, Kling 2.1, and more). No credits system, uses your own API key. |
+| [AI-Short-Drama-Studio](https://github.com/QIUZHI27/AI-Short-Drama-Studio) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/QIUZHI27/AI-Short-Drama-Studio?style=flat-square) | 面向 AI Agent 的短剧与短视频工作室。支持小说改编、分集续写、分镜提示词和成片审核，可对接视频复刻技能。 |
 
 ## Social Media MCP Servers
 
@@ -106,6 +107,7 @@
 | [social0-oss](https://github.com/indiefleet/social0-oss) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/indiefleet/social0-oss?style=flat-square) | Open-source multi-platform social media scheduler — compose once and publish to 9 networks in parallel, with live analytics, a unified inbox, and a REST API, CLI and MCP server for AI agents. Power... |
 | [silkline-mcp](https://github.com/silklinedata/silkline-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/silklinedata/silkline-mcp?style=flat-square) | Hosted MCP server for live public data from the Chinese internet: Xiaohongshu, Douyin, Weibo, Taobao and more. Pay per record. |
 | [youtube-tiktok-instagram-transcript-mcp](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp?style=flat-square) | YouTube, TikTok and Instagram Reel transcript MCP server for Claude, Cursor and ChatGPT: AI transcription when captions are missing, plus YouTube search, channels and playlists. By TranscriptFetch. |
+| [beacon](https://github.com/waiyanwh/beacon) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/waiyanwh/beacon?style=flat-square) | Self-hosted social media scheduler for YouTube, Facebook Pages and TikTok, with a built-in MCP server so your AI agent can post for you. One Rust binary + SQLite. |
 
 ## Content Creation Skills
 
@@ -149,6 +151,7 @@
 | [openshorts](https://github.com/mutonby/openshorts) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/mutonby/openshorts?style=flat-square) | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU s... |
 | [favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/alisadiq-ai/favstash-ai-video-editing-skills?style=flat-square) | AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio. |
 | [ViralMint](https://github.com/openclaw-easy/ViralMint) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=flat-square) | Open-source edition of ViralMint (viralmint.net): a local-first AI video editor for creators. Clip long videos into captioned shorts, turn scripts into videos, scout trends, design motion graphics,... |
+| [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/wrg32786/aigent-talking-head?style=flat-square) | Free, open-source talking-head video editor (not an avatar generator). Turn one phone clip of yourself into a captioned vertical reel for TikTok, Reels and Shorts. Runs locally with Whisper and FFm... |
 
 ---
 
