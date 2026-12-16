@@ -61,6 +61,7 @@
 | [awesome-faceless](https://github.com/sasharun/awesome-faceless) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=flat-square) | 100+ AI tools & open-source pipelines for faceless YouTube, Shorts & TikTok (EN/中文/ES/JA/KO): TTS & local voices (ElevenLabs/Kokoro/Qwen3), video (Kling/Seedance/Veo/Wan/Runway), editing, automatio... |
 | [ComfyUI-Higgsfield-Direct](https://github.com/jeremieLouvaert/ComfyUI-Higgsfield-Direct) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jeremieLouvaert/ComfyUI-Higgsfield-Direct?style=flat-square) | Direct Higgsfield API integration for ComfyUI — multi-model image & video generation (Soul 2.0, Seedream 4, Kling 2.1, and more). No credits system, uses your own API key. |
 | [AI-Short-Drama-Studio](https://github.com/QIUZHI27/AI-Short-Drama-Studio) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/QIUZHI27/AI-Short-Drama-Studio?style=flat-square) | 面向 AI Agent 的短剧与短视频工作室。支持小说改编、分集续写、分镜提示词和成片审核，可对接视频复刻技能。 |
+| [Magic Hour Skills](https://github.com/magichourhq/skills) | Claude Code / Multi | — | 🟢 Active | ![](https://img.shields.io/github/stars/magichourhq/skills?style=flat-square) | Official MIT-licensed Magic Hour agent skills for image-to-video, text-to-video, talking video, lip-sync, face swap, and image editing via Magic Hour MCP or API, with setup for Claude Code, Codex, and Cursor. |
 
 ## Social Media MCP Servers
 
