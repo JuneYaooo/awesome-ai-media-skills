@@ -152,6 +152,7 @@
 | [favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/alisadiq-ai/favstash-ai-video-editing-skills?style=flat-square) | AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio. |
 | [ViralMint](https://github.com/openclaw-easy/ViralMint) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=flat-square) | Open-source edition of ViralMint (viralmint.net): a local-first AI video editor for creators. Clip long videos into captioned shorts, turn scripts into videos, scout trends, design motion graphics,... |
 | [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/wrg32786/aigent-talking-head?style=flat-square) | Free, open-source talking-head video editor (not an avatar generator). Turn one phone clip of yourself into a captioned vertical reel for TikTok, Reels and Shorts. Runs locally with Whisper and FFm... |
+| [awesome-video-toolkit](https://github.com/romanticamaj/awesome-video-toolkit) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/romanticamaj/awesome-video-toolkit?style=flat-square) | Task-indexed list of open-source video & animation tools for AI agents: editing, captions, motion graphics, AI video generation, upscaling, rendering. EN / 繁中, JSON for agents. |
 
 ---
 
