@@ -132,6 +132,7 @@
 | [social-media-caption-generator-claude](https://github.com/rediumvex/social-media-caption-generator-claude) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/rediumvex/social-media-caption-generator-claude?style=flat-square) | Social media caption generator as a Claude skill — turn any text, script, or screenshot into ready-to-post captions for Instagram Reels, Carousel, TikTok, Threads, Facebook, YouTube Shorts. Algorit... |
 | [skills](https://github.com/social-media-skills/skills) | OpenClaw | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/social-media-skills/skills?style=flat-square) | 106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents. |
 | [omnimux-client](https://github.com/omnimux-ai/omnimux-client) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/omnimux-ai/omnimux-client?style=flat-square) | Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。 |
+| [postory](https://github.com/postory-io/postory) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/postory-io/postory?style=flat-square) | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others. |
 
 ## Video Processing Skills
 
