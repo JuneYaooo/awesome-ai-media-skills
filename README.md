@@ -108,6 +108,7 @@
 | [silkline-mcp](https://github.com/silklinedata/silkline-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/silklinedata/silkline-mcp?style=flat-square) | Hosted MCP server for live public data from the Chinese internet: Xiaohongshu, Douyin, Weibo, Taobao and more. Pay per record. |
 | [youtube-tiktok-instagram-transcript-mcp](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp?style=flat-square) | YouTube, TikTok and Instagram Reel transcript MCP server for Claude, Cursor and ChatGPT: AI transcription when captions are missing, plus YouTube search, channels and playlists. By TranscriptFetch. |
 | [beacon](https://github.com/waiyanwh/beacon) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/waiyanwh/beacon?style=flat-square) | Self-hosted social media scheduler for YouTube, Facebook Pages and TikTok, with a built-in MCP server so your AI agent can post for you. One Rust binary + SQLite. |
+| [Virlo-Agent-Plugin](https://github.com/Virlo-AI/Virlo-Agent-Plugin) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/Virlo-AI/Virlo-Agent-Plugin?style=flat-square) | Give your AI agent a social media brain: TikTok, YouTube Shorts & Instagram Reels trends, viral video analysis, creators, sounds & hashtags. MCP server + skills for Claude Code, Cursor, Codex. |
 
 ## Content Creation Skills
 
