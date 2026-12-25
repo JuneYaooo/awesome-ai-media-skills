@@ -156,7 +156,7 @@
 | [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/wrg32786/aigent-talking-head?style=flat-square) | Free, open-source talking-head video editor (not an avatar generator). Turn one phone clip of yourself into a captioned vertical reel for TikTok, Reels and Shorts. Runs locally with Whisper and FFm... |
 | [awesome-video-toolkit](https://github.com/romanticamaj/awesome-video-toolkit) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/romanticamaj/awesome-video-toolkit?style=flat-square) | Task-indexed list of open-source video & animation tools for AI agents: editing, captions, motion graphics, AI video generation, upscaling, rendering. EN / 繁中, JSON for agents. |
 | [CreativeWorkshop-for-Agents](https://github.com/imagine-art/CreativeWorkshop-for-Agents) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/imagine-art/CreativeWorkshop-for-Agents?style=flat-square) | Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts. |
-
+| [NeuLume OCR](https://github.com/neulume/neulume-ocr-mcp) | MCP Server / Skills | — | 🟢 Active | ![](https://img.shields.io/github/stars/neulume/neulume-ocr-mcp?style=flat-square) | Local stdio MCP server (`uvx neulume-ocr-mcp`) and 7 Agent Skills for video hard-subtitle OCR with SRT/WebVTT export and timestamp search, plus batch image OCR of up to 1,000 files with JSONL/XLSX export (requires `NEULUME_API_KEY`). |
 ---
 
 ## FAQ
