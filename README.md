@@ -163,6 +163,8 @@
 
 ---
 
+| [VidTidy 净影](https://github.com/langgoo5249-a11y/vidtidy-mcp) | MCP Server / API | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/langgoo5249-a11y/vidtidy-mcp?style=flat-square) | Remote MCP (https://mcp.vidtidy.cn/mcp, 10 tools) and API for cleaning your own or authorized video: AI subtitle/watermark removal, HD restoration, transcript extraction, AI subtitle replacement, 14 tools total. New accounts get 50 free credits; pricing https://vidtidy.cn/pricing |
+
 ## FAQ
 
 ### What is a Claude Code Skill?
