@@ -62,6 +62,7 @@
 | [ComfyUI-Higgsfield-Direct](https://github.com/jeremieLouvaert/ComfyUI-Higgsfield-Direct) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jeremieLouvaert/ComfyUI-Higgsfield-Direct?style=flat-square) | Direct Higgsfield API integration for ComfyUI — multi-model image & video generation (Soul 2.0, Seedream 4, Kling 2.1, and more). No credits system, uses your own API key. |
 | [AI-Short-Drama-Studio](https://github.com/QIUZHI27/AI-Short-Drama-Studio) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/QIUZHI27/AI-Short-Drama-Studio?style=flat-square) | 面向 AI Agent 的短剧与短视频工作室。支持小说改编、分集续写、分镜提示词和成片审核，可对接视频复刻技能。 |
 | [social-flow](https://github.com/ttalkkaklab/social-flow) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/ttalkkaklab/social-flow?style=flat-square) | Plan stories, review storyboards and turn approved shots into short videos or long-form YouTube episodes. A Claude Code and Codex plugin with recurring characters, a bundled MCP server and publishi... |
+| [ai-short-drama-skill](https://github.com/xixihhhh/ai-short-drama-skill) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/xixihhhh/ai-short-drama-skill?style=flat-square) | Dramake — Open-source AI short-drama director skill for Claude Code, Codex, Cursor & WorkBuddy. Script, character bible, storyboard, Wan 3 / Seedance 2.5 / MiniMax H3 routing, dubbing & offline QA ... |
 
 ## Social Media MCP Servers
 
